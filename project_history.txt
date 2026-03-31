@@ -1,0 +1,207 @@
+    1  cat /etc/fedora-release
+    2  hostname
+    3  ip addr show
+    4  nmcli connection show
+    5  nmcli connection modify enp0s8 ipv4.addresses 192.168.1.100/24
+    6  asdsdfsdfxzcasdasdывфы
+    7  nmcli connection modify "Проводное подключение 1" ipv4.addresses 192.168.1.100/24
+    8  nmcli connection modify "Проводное подключение 1" ipv4.gateway 192.168.1.1
+    9  nmcli connection modify "Проводное подключение 1" ipv4.dns 8.8.8.8
+   10  nmcli connection modify "Проводное подключение 1" ipv4.method manual
+   11  nmcli connection down "Проводное подключение 1"
+   12  nmcli connection up "Проводное подключение 1"
+   13  hostnamectl set-hostname mephi-2026.domain.local
+   14  hostnamectl
+   15  ip addr show "Проводное подключение 1"
+   16  nmcli connection show
+   17  ip addr show "Проводное подключение 1"
+   18  ip addr show enp0s8
+   19  dnf makecache
+   20  s
+   21  ping -c 2 192.168.1.1
+   22  ip link show
+   23  nmcli connection show
+   24  nmcli connection up "Проводное подключение 1"
+   25  ping -c 2 192.168.1.1
+   26  nmcli connection modify "Проводное подключение 1" ipv4.addresses 192.168.1.100/24
+   27  nmcli connection modify "Проводное подключение 1" ipv4.gateway 192.168.1.1
+   28  nmcli connection modify "Проводное подключение 1" ipv4.dns 8.8.8.8
+   29  nmcli connection modify "Проводное подключение 1" ipv4.method manual
+   30  nmcli connection down "Проводное подключение 1"
+   31  nmcli connection up "Проводное подключение 1"
+   32  nmcli connection show
+   33  ip addr show enp0s8
+   34  ip route show
+   35  cat /etc/resolv.conf
+   36  ping -c 2 192.168.1.1
+   37  ip addr show enp0s8
+   38  nmcli connection modify "Проводное подключение 1" ipv4.method auto
+   39  nmcli connection down "Проводное подключение 1"
+   40  nmcli connection up "Проводное подключение 1"
+   41  ip addr show epn0s8
+   42  ip addr show enp0s8
+   43  ip route show
+   44  ping -c 2 192.168.1.1
+   45  ip addr show enp0s8
+   46  nmcli connection modify "Проводное подключение 1" -ipv4.addresses 192.168.1.100/24
+   47  nmcli connection modify "Проводное подключение 1" ipv4.method auto
+   48  nmcli connection modify "Проводное подключение 1" ipv4.gateway ""
+   49  nmcli connection modify "Проводное подключение 1" ipv4.addresses ""
+   50  nmcli connection down "Проводное подключение 1"
+   51  nmcli connection up "Проводное подключение 1"
+   52  ip addr show enp0s8
+   53  nmcli connection modify "Проводное подключение 1" ipv4.method manual
+   54  nmcli connection modify "Проводное подключение 1" \ ipv4.method manual \ ipv4.addresses 10.0.2.100/24 \ ipv4.gateway 10.0.2.1 \ ipv4.dns 8.8.8.8
+   55  nmcli connection modify "Проводное подключение 1" \ipv4.method manual \ipv4.addresses 10.0.2.100/24 \ipv4.gateway 10.0.2.1 \ipv4.dns 8.8.8.8
+   56  nmcli connection down "Проводное подключение 1"
+   57  nmcli connection up "Проводное подключение 1"
+   58  ip addr show enp0s8
+   59  ping -c 2 192.168.1.1
+   60  ip addr show enp0s8
+   61  ip route show defaul
+   62  ip route show default
+   63  ping -c 3 10.0.2.1
+   64  ip addr show 
+   65  ip neigh show
+   66  ip addr show enp0s8
+   67  ping -c 3 10.0.2.1
+   68  nmcli connection modify 
+   69  nmcli connection modify "Проводное подключение 1" ipv4.nethod auto
+   70  nmcli connection modify "Проводное подключение 1" ipv4.method auto
+   71  nmcli connection down "Проводное подключение 1"
+   72  nmcli connection up "Проводное подключение 1"
+   73  ip addr show enp0s8
+   74  ip route show
+   75  ping -c 3 8.8.8.8
+   76  ip route show
+   77  ip addr show enp0s8
+   78  ip route show | grep default
+   79  ip link show
+   80  nmcli connection add type ethernet con-name static-enp0s9 ifname enp0s9 \ipv4.method manual \ipv4.addresses 192.168.1.100/24 \ipv4.gateway 192.168.1.1 \ ipv4.dns 8.8.8.8
+   81  nmcli connection add type ethernet con-name static-enp0s9 ifname enp0s9 \ipv4.method manual \ipv4.addresses 192.168.1.100/24 \ipv4.gateway 192.168.1.1 \ipv4.dns 8.8.8.8
+   82  nmcli connection up static-enp0s9
+   83  ip addr show enp0s9
+   84  ip addr show enp0s8
+   85  hostnamectl
+   86  ping -c 4 8.8.8.8 > /tmp/network_check.txt
+   87  ping -c 4 192.168.1.1. >> /tmp/network_check.txt
+   88  ping -c 4 192.168.1.1 >> /tmp/network_check.txt
+   89  dnf makecache
+   90  def install -y nginx tcpdump libcap-ng-utils
+   91  dnf install -y nginx tcpdump libcap-ng-utils
+   92  sudo dnf install -y nginx tcpdump libcap-ng-utils
+   93  cd /tmp
+   94  dnf download tcpdump
+   95  ls -la tcpdump*.rpm
+   96  rpm -ivh tcpdump-*.rpm
+   97  rpm -q tcpdump
+   98  rpm -qi tcpdump
+   99  tcpdump --version
+  100  lsblk
+  101  fdisk /dev/sdb
+  102  lsblk
+  103  ls -la /dev/sd*
+  104  fdisk -l
+  105  lsblk
+  106  cd /
+  107  fdisk /dev/sdb
+  108  sudo fdisk /dev/sdb
+  109  lbdisk
+  110  lsblk
+  111  fdisk /dev/sdb
+  112  mkfs.ext4 -L MEPHI_DATA /dev/sdb1
+  113  sudo fdisk /dev/sdb
+  114  lsblk /dev/sdb
+  115  sudo mkfs.ext4 -L MEPHI_DATA /dev/sdb1
+  116  sudo mkdir -p /data/mephi-web
+  117  echo "LABEL=MEPHO_DATA /data/mephi-web ext4 defaults 0 2" | sudo tee -a /etc/fstab
+  118  sudo mount -a
+  119  echo "LABEL=MEPHI_DATA /data/mephi-web ext4 defaults 0 2" | sudo tee -a /etc/fstab
+  120  sudo mount -a
+  121  sudo systemctl daemon-reload
+  122  sudo mount -a
+  123  sudo nano /etc/fstab
+  124  sudo systemctl daemon-reload
+  125  sudo blkid | grep MEPHI
+  126  sudo mount -a
+  127  df -h /data/mephi-web
+  128  lsblk
+  129  systemctl start nginx
+  130  systemctl enable nginx
+  131  systemctl status nginx
+  132  journalctl -u nginx --since "5 minutes ago" > /tmp/nginx_recent_logs.txt
+  133  ping -c 8.8.8.8 > /tmp/network_check.txt
+  134  ping -c 4 8.8.8.8 > /tmp/network_check.txt
+  135  ping -c 4 192.168.1.1 >> /tmp/network_check.txt
+  136  cat /tmp/nginx_recent_logs.txt
+  137  useradd mephi-admin
+  138  sudo useradd mephi-admin
+  139  echo "P@ssw0rd2026" | sudo passwd --stdin mephi-admin
+  140  sudo groupadd mephi-devs
+  141  sudo usermod -aG mephi-devs mephi-admin
+  142  ls -ld /data/mepho-web
+  143  ls -ld /data/mephi-web
+  144  chown mepho-admin:mephi-devs /data/mephi-web
+  145  chown mephi-admin:mephi-devs /data/mephi-web
+  146  sudo chown mephi-admin:mephi-devs /data/mephi-web
+  147  sudo chmod 2775 /data/mephi-web
+  148  ls -ld /data/mephi-web
+  149  getenforce
+  150  sed -i 's/SELINUX=.*/SELINUX=enforcing/' /etc/selinux/config
+  151  sudo -i
+  152  cat /etc/selinuc/congig | grep SELINUX=
+  153  cat /etc/selinux/congig | grep SELINUX=
+  154  sudo sed -i 's/SELINUX=.*/SELINUX=enforcing/' /etc/selinux/config
+  155  cat /etc/selinux/congig | grep SELINUX=
+  156  sudo setenforce 1
+  157  getenforce
+  158  sudo semanage fcontext -a -t httpd_sys_connect_t "/data/mephi-web(/.*)?"
+  159  sudo semanage fcontext -a -t httpd_sys_content_t "/data/mephi-web(/.*)?"
+  160  sudo restorecon -Rv /data/mephi-web
+  161  ls -Z /data/mephi-web
+  162  chmod u-s /usr/sbin/tcpdump
+  163  sudo chmod u-s /usr/sbin/tcpdump
+  164  setcap cap_net_raw,cap_net_admin+ep /usr/sbin/tcpdump
+  165  sudo setcap cap_net_raw,cap_net_admin+ep /usr/sbin/tcpdump
+  166  getcap /usr/sbin/tcpdump
+  167  sudo -u mephi-admin tcpdump --help
+  168  echo "root" > /etc/ssh/denied_users
+  169  sudo echo "root" > /etc/ssh/denied_users
+  170  echo "root" | sudo tee /etc/ssh/denied_users
+  171  cat /etc/ssh/denied_users
+  172  sed -i '/pa,_deny.so/i auth required pem_listfile.so onerr=fail item=user sense=deny file=/etc/ssh/denied_users' /etc/pam.d/system-auth
+  173  sudo sed -i '/pa,_deny.so/i auth required pem_listfile.so onerr=fail item=user sense=deny file=/etc/ssh/denied_users' /etc/pam.d/system-auth
+  174  sudo sed -i '/pa,_deny.so/i auth required pem_listfile.so onerr=fail item=user sense=deny file=/etc/ssh/denied_users' /etc/pam.d/sshd
+  175  sudo tail -5 /etc/pam.d/system-auth
+  176  sudo tail -5 /etc/pam.d/sshd
+  177  su - mephi-admin
+  178  cat > /etc/nginx/conf.d/mephi.conf << E0F
+server {
+isten 80;
+server_name _:
+root /data/mephi-web;
+index index.thml;
+}
+E0F
+
+  179  sudo nano /etc/nginx/conf.d/mephi.conf
+  180  mv /etc/nginx/conf.d/default.conf /etc/nginx/conf.d/default.conf.bak
+  181  sudo cat /etc/nginx/conf.d/mephi.conf
+  182  ls -la /etc/nginx/conf.d/
+  183  sudo cat /etc/nginx/nginx.conf | grep include
+  184  ls /etc/nginx/conf.d/
+  185  sudo cat /etc/nginx/conf.d/mephi.conf
+  186  sudo nginx -t
+  187  sudo nano /etc/nginx/conf.d/mephi.conf
+  188  sudo nginx -t
+  189  sudo systemctl restart nginx
+  190  sudo systemctl status nginx
+  191  sudo -u mephi-admin bash -c 'echo "hello from studen 255943
+" > /data/mephi-web/index.html'
+  192  cat /data/mephi-web/index.html
+  193  ls -la /data/mephi-web/
+  194  ls -Z /data/mephi-web/
+  195  curl http://localhost
+  196  curl http://192.168.1.100
+  197  history > ~project_history.txt
+  198  history > ~/project_history.txt
